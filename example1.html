@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>CSS Color Properties</title>
+        <style>
+          .mynav {
+            background-color:black;
+            padding: 10px;
+          }
+          .mynav a {
+            color: yellow;
+          }
+            /* css descendent selector of greater than symbol > says find a child with matching parent */
+            #mycolor>p {
+                color: #1C350E;
+            }
+            #mybkgndcolor>p {
+                background-color:#FFEDEE;
+                color: #000;
+                /* use padding to increase background colored area beyond just content box */
+                padding:20px;
+            }
+            /* a class-based selector is just the period before the class value */
+            .mybkgndimg {
+                /* to specify an external file path use url() */
+                background-image:url(bkgnd.jpg);
+            }
+            
+            /*
+            .mybkgndimg:hover {
+                background-image:url(bkgnd-hover.jpg);
+            }
+            */
+
+            body {
+                /* set a gradient color as a background prop value */
+                /* background: linear-gradient( to bottom, #918E43, #1C350E ); */
+               background: rgb(193,104,124);
+               background: linear-gradient( to bottom, #918E43, #1C350E );
+                color:#fff;
+            }
+            /* spacebar = descendent selector to find all children of any level */
+            #mybordercolor span {
+                border-bottom-color:#8C141A;
+                border-bottom-style:double;
+                border-bottom-width:8px;
+            }
+            #myopacity>p {
+                opacity: 0.2;
+            }
+            
+            .myemoji {
+              
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mynav">
+          <a href="#">Link 1</a>
+          <a href="#">Link 2</a>
+          <a href="#">Link 3</a>
+        </div>
+        <h1><span class="fas fa-hand myemoji"></span></span>CSS Color Properties</h1>
+        <div id="mycolor">
+            <h2>color Property</h2>
+            <p>Example of this property.</p>
+        </div>
+        <div id="mybkgndcolor">
+            <h2>background-color Property</h2>
+            <p>Example of this property.</p>
+        </div>
+        <div class="mybkgndimg">
+            <h2>background-image Property</h2>
+            <p>Example of this property.</p>
+        </div>
+        <div id="mybordercolor">
+            <h2>border-color Property</h2>
+            <p><span>Example of this property.</span></p>
+        </div>
+        <div id="myopacity">
+            <h2>opacity Property</h2>
+            <p>Example of this property.</p>
+        </div>
+        <div id="mygradient">
+            <h2>Linear Gradient Background</h2>
+            <p>This is a linear gradient.</p>
+        </div>
+    </body>
+</html>

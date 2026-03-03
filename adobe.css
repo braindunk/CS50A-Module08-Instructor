@@ -1,0 +1,23 @@
+/* Color Theme Swatches in Hex */
+.My-Color-Theme-1-hex { color: #388BD9; }
+.My-Color-Theme-2-hex { color: #4C38D9; }
+.My-Color-Theme-3-hex { color: #3858D9; }
+.My-Color-Theme-4-hex { color: #38BED9; }
+.My-Color-Theme-5-hex { color: #8038D9; }
+.My-Color-Theme-6-hex { color: #8192D9; }
+
+/* Color Theme Swatches in RGBA */
+.My-Color-Theme-1-rgba { color: rgba(56, 139, 217, 1); }
+.My-Color-Theme-2-rgba { color: rgba(76, 56, 217, 1); }
+.My-Color-Theme-3-rgba { color: rgba(56, 88, 217, 1); }
+.My-Color-Theme-4-rgba { color: rgba(56, 190, 217, 1); }
+.My-Color-Theme-5-rgba { color: rgba(128, 56, 217, 1); }
+.My-Color-Theme-6-rgba { color: rgba(129, 146, 217, 1); }
+
+/* Color Theme Swatches in HSLA */
+.My-Color-Theme-1-hsla { color: hsla(209, 67, 53, 1); }
+.My-Color-Theme-2-hsla { color: hsla(247, 67, 53, 1); }
+.My-Color-Theme-3-hsla { color: hsla(228, 67, 53, 1); }
+.My-Color-Theme-4-hsla { color: hsla(190, 67, 53, 1); }
+.My-Color-Theme-5-hsla { color: hsla(266, 67, 53, 1); }
+.My-Color-Theme-6-hsla { color: hsla(228, 53, 67, 1); }

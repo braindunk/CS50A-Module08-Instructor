@@ -1,0 +1,38 @@
+/* Color Theme Swatches in Hex */
+.firebird-baby-1-hex { color: #436FCF; }
+.firebird-baby-2-hex { color: #A944B5; }
+.firebird-baby-3-hex { color: #FF4B8F; }
+.firebird-baby-4-hex { color: #FAA168; }
+.firebird-baby-5-hex { color: #FF866D; }
+
+/* Color Theme Swatches in RGBA */
+.firebird-baby-1-rgba { color: rgba(67, 111, 206, 1); }
+.firebird-baby-2-rgba { color: rgba(169, 68, 181, 1); }
+.firebird-baby-3-rgba { color: rgba(255, 75, 142, 1); }
+.firebird-baby-4-rgba { color: rgba(249, 161, 104, 1); }
+.firebird-baby-5-rgba { color: rgba(255, 133, 108, 1); }
+
+#myid {
+  color: rgba(67, 111, 206, 0.9);
+}
+
+/* Color Theme Swatches in Hex */
+.My-Color-Theme-1-hex { color: #50367A; }
+.My-Color-Theme-2-hex { color: #D3BAFB; }
+.My-Color-Theme-3-hex { color: #A46EFA; }
+.My-Color-Theme-4-hex { color: #675B7A; }
+.My-Color-Theme-5-hex { color: #8258C7; }
+
+/* Color Theme Swatches in RGBA */
+.My-Color-Theme-1-rgba { color: rgba(80, 54, 122, 1); }
+.My-Color-Theme-2-rgba { color: rgba(211, 186, 251, 1); }
+.My-Color-Theme-3-rgba { color: rgba(164, 110, 250, 1); }
+.My-Color-Theme-4-rgba { color: rgba(103, 91, 122, 1); }
+.My-Color-Theme-5-rgba { color: rgba(130, 88, 199, 1); }
+
+/* Color Theme Swatches in HSLA */
+.My-Color-Theme-1-hsla { color: hsla(262, 38, 34, 1); }
+.My-Color-Theme-2-hsla { color: hsla(263, 89, 85, 1); }
+.My-Color-Theme-3-hsla { color: hsla(263, 93, 70, 1); }
+.My-Color-Theme-4-hsla { color: hsla(263, 14, 41, 1); }
+.My-Color-Theme-5-hsla { color: hsla(262, 49, 56, 1); }

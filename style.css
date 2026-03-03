@@ -1,0 +1,50 @@
+/* id based selector */
+#palette1 {
+  background-color:#000;
+}
+/* descendent selector: id-based parent selector, class-based child selector */
+#palette1 .swatch {
+  color:#fff;
+  padding:5px;
+}
+/* descendent selector: id-based parent selector, class-based child selector with nth-child pseudo class */
+#palette1 .swatch:nth-child(1) {
+  background-color:#D9415D;
+}
+#palette1 .swatch:nth-child(2) {
+  background-color:#E95966;
+}
+#palette1 .swatch:nth-child(3) {
+  background-color:#8C4D6B;
+}
+#palette1 .swatch:nth-child(4) {
+  background-color:#261B40;
+}
+#palette1 .swatch:nth-child(5) {
+  background-color:#79C3C2;
+}
+
+#palette2 {
+  background-color:#000;
+}
+#palette2 .swatch:nth-child(1) {
+  background-color:#9DBFC7;
+}
+#palette2 .swatch:nth-child(2) {
+  background-color:#769CAB;
+}
+#palette2 .swatch:nth-child(3) {
+  background-color:#517D91;
+}
+#palette2 .swatch:nth-child(4) {
+  background-color:#3E6A82;
+}
+#palette2 .swatch:nth-child(5) {
+  background-color:#36576B;
+}
+
+.gradient {
+  background: rgb(36,0,8);
+  background: linear-gradient(45deg, rgba(36,0,8,1) 0%, rgba(9,121,32,1) 35%, rgba(185,178,5,1) 66%, rgba(0,255,125,1) 100%);
+}
+
